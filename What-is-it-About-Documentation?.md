@@ -21,7 +21,9 @@ The output **from both _echo_ statements** is `This is a te`
 
 Two different methods, exact same output. My point is not that one method is "wrong", or that the other method is "better". My point is that **not everyone thinks the same way**. Code that is blindingly obvious to me may be confusingly obscure to someone else, and vice-versa. 
 
-Well-written comments don't explain **what** your code does - they explain **why it works the way it does**. They reveal your design in human terms. The code is for the computer, the comments are for whoever has to maintain your code.
+Well-written comments don't explain **what** your code does - they explain **why it works the way it does**. They reveal your design in human terms.
+
+`The code is for the computer, the comments are for whoever has to maintain your code.`
 
 Plain language is fine; no one expects comments in [iambic pentameter](https://en.wikipedia.org/wiki/Iambic_pentameter).
 
@@ -30,6 +32,7 @@ Most of my tools have a `Help` screen; it gets displayed when the tool is invoke
 
 Not that long ago, I worked with a guy who thought himself so clever for coming up with:
 > I'll put the text of my 'Help' screen in a block of comments, and I'll make each line start with '# HELP' so I can **grep** my script and get those lines and use **awk** to chop off the leading text.
+
 He was more about the letter than the spirit of the idea. Sure, it works (kinda). No real way to enhance the readability or control formatting; just a plain text dump and hopefully there'd never be a mistaken RegEx match.
 
 The problem? He spent so much time and energy coming up with a way to make it easy for him to do that he forgot it wasn't about him.
