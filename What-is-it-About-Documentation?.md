@@ -35,4 +35,8 @@ Not that long ago, I worked with a guy who thought himself so clever for coming 
 
 He was more about the letter than the spirit of the idea. Sure, it works (kinda). No real way to enhance the readability or control formatting; just a plain text dump and hopefully there'd never be a mistaken RegEx match.
 
-The problem? He spent so much time and energy coming up with a way to make it easy for him to do that he forgot it wasn't about him.
+The problem? He forgot it wasn't about him. His primary concern was not "How can I effectively communicate with the people using the code I've written?" Instead, his first thought was "How can I slap something together that is quick and easy for me to do?".
+
+Instead of considering it the mark of a professional, he thought of documentation as a burden, an annoying chore, and an opportunity to use his talents to avoid rather than to communicate.
+
+At least he recognized the need for documentation, I suppose.
