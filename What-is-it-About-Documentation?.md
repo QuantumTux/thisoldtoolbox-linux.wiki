@@ -37,6 +37,6 @@ He was more about the letter than the spirit of the idea. Sure, it works (kinda)
 
 The problem? He forgot it wasn't about him. His primary concern was not "How can I effectively communicate with the people using the code I've written?" Instead, his first thought was "How can I slap something together that is quick and easy for me to do?".
 
-Instead of considering it the mark of a professional, he thought of documentation as a burden, an annoying chore, and an opportunity to use his talents to avoid rather than to communicate.
+Instead of considering it the mark of a professional, he thought of documentation as a burden, an annoying chore, and an opportunity to use his talents to avoid effort rather than to communicate.
 
 At least he recognized the need for documentation, I suppose.
