@@ -11,7 +11,7 @@ Really, it's not that hard to do.
 Trust me, you don't have to write [War and Peace](https://en.wikipedia.org/wiki/War_and_Peace).
 
 ## Comments Are Code For Humans
-Give 100 programmers a coding problem, and you'll get 128 different programs. There's always a perfectly valid solution that is different from whatever you wrote. Look at this example in modern BASH:
+Give 100 programmers a coding problem, and you'll get 128 different programs. There's always a perfectly valid solution that is different from whatever you wrote. Look at this (admittedly simple) example in modern BASH:
 
     export MY_STRING='This is a test'
     echo ${MY_STRING} | awk '{ print substr($0,1,length-2) }' )
