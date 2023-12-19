@@ -12,7 +12,7 @@ Really, it's not that hard to do; you don't have to write [War and Peace](https:
 Give 100 programmers a coding problem, and you'll get 128 different programs. There's always a perfectly valid solution that is different from whatever you wrote. Look at this (admittedly simple) example in modern BASH:
 
     export MY_STRING='This is a test'
-    echo ${MY_STRING} | awk '{ print substr($0,1,length-2) }' )
+    echo ${MY_STRING} | awk '{ print substr($0,1,length-2) }'
     echo ${MY_STRING:0:(-2)}
 
 The output **from both _echo_ statements** is `This is a te`
