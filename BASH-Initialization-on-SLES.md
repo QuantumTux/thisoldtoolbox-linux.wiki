@@ -23,7 +23,7 @@ In the **SLES** environment specifically, an **_Interactive_** **Login** shell w
 
 That does seem to differ somewhat from the process described in the GNU documentation.
 
-Assuming that the **BASH_ENV** environment variable is not defined, an **_Non-Interactive_** **Non-Login** shell will read and execute the following files, in the following order:
+Assuming that the **BASH_ENV** environment variable is not defined, a **_Non-Interactive_** **Non-Login** shell will read and execute the following files, in the following order:
 
 * /etc/bash.bashrc
 * /etc/bash.bashrc.local
