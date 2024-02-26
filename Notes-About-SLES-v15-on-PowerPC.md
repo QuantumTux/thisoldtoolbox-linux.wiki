@@ -14,7 +14,7 @@ This is one of the most-reliable ways of checking for PowerPC.
 `uname -m` returns **ppc64le**, at least on IBM Power9. On IBM Power7, it would return **ppc64**. This is because IBM Power9 is [little-endian](https://en.wikipedia.org/wiki/Endianness) and Power7 was **big-endian**. IBM Power8 could function either way (technically, the PowerPC architecture is **bi-endian** - this page is about what I've encountered in the products I've used).
 
 ## dmidecode and python-dmidecode
-IBM PowerPC has no DMI data as the [dmidecode](https://en.wikipedia.org/wiki/Dmidecode) would understand it, and so that executable is not in the SLES on PowerPC distribution. Oddly, the distribution does include **python-dmidecode**; but I never had time to experiment with it.
+IBM PowerPC has no DMI data as the [dmidecode](https://en.wikipedia.org/wiki/Dmidecode executable) would understand it, so that executable is not in the SLES on PowerPC distribution. Oddly, the distribution does include **python-dmidecode**; but I never had time to experiment with it.
 
 ## lspci
 This tool did report NVMe drives in the P980 frame that had been assigned to the LPAR; however, it understandably did not "see" the NVMe drives otherwise.
